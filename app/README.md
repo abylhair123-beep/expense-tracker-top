@@ -1,6 +1,6 @@
 # Expense Tracker – Топ версия
 
-Это мой **топовый Expense Tracker** с красивым GUI на PyQt6, полностью готовый к показу работодателю.  
+Это мой **топовый Expense Tracker** с красивым GUI на PyQt6
 
 ---
 

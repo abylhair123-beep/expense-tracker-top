@@ -1,0 +1,8 @@
+PyQt6
+SQLAlchemy
+matplotlib
+pyqtgraph
+pdfkit
+Jinja2
+pandas
+python-dateutil
